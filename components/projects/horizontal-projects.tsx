@@ -122,6 +122,20 @@ const PROJECTS: Project[] = [
     image: "/project/aec.png",
     imageAlt: "Softix News content management portal",
   },
+   {
+    id: "Study-Plus",
+    icon: Users,
+    iconLabel: "Study Plus",
+    title:
+      "A consultancy management platform for coordinating services, clients, and internal workflows.",
+    description:
+      "Designed around client and service coordination, helping consultancy teams manage their operations through a structured digital workflow.",
+    meta: "QA & Project Management",
+    imageRatio: 1024 / 768,
+    image: "/project/study.png",
+    imageAlt: "Study Plus consultancy management system",
+  },
+  
 ];
 
 export function HorizontalProjects(): ReactNode {
