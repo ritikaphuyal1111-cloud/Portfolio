@@ -6,7 +6,7 @@ import {
   ClipboardCheck,
   FileSpreadsheet,
   FlaskConical,
-  Github,
+
   Globe,
   ListChecks,
   RefreshCcw,
