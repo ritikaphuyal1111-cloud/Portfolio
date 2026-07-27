@@ -20,6 +20,20 @@ const ENTRIES: Entry[] = [
     slug: "linear",
     brand: "#5E6AD2",
   },
+  {
+    company: "Build4Byte",
+    role: "QA Tester",
+    period: "2021-2022",
+    slug: "linear",
+    brand: "#5E6AD2",
+  },
+  {
+    company: "Everest List",
+    role: "Research & Development / Digital Marketing Coordinator",
+    period: "2021 - 2022",
+    slug: "linear",
+    brand: "#5E6AD2",
+  },
 
 ];
 
@@ -137,20 +151,11 @@ function CompanyLogo({ entry }: { entry: Entry }): ReactNode {
         ...(entry.slug ? {} : { backgroundColor: entry.brand }),
       }}
     >
-      {entry.slug ? (
-        <img
-          src={`https://softix.info/frontend/images/logobtm.webp`}
-          alt=""
-          width={24}
-          height={24}
-          className="h-6 w-6"
-          draggable={false}
-        />
-      ) : (
-        <span className="text-[18px] font-semibold tracking-tight text-white">
+     
+        <span className="text-[22px] font-bold tracking-tight text-black ">
           {initials}
         </span>
-      )}
+      
     </span>
   );
 }

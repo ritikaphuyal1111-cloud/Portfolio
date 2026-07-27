@@ -217,3 +217,48 @@ html[data-theme-anim="1"]::view-transition-new(root) {
 .project-card:hover .project-card__image-inner {
   transform: scale(1.06);
 }
+
+.horizontal-projects {
+  width: 100%;
+  height: 100vh;
+  display: flex;
+  align-items: center;
+}
+
+.horizontal-projects__track {
+  display: flex;
+  gap: 1.5rem;
+  padding-left: 1.5rem;
+  will-change: transform;
+}
+
+.horizontal-projects__card {
+  flex-shrink: 0;
+  width: 350px;
+  display: flex;
+  flex-direction: column;
+}
+
+@media (min-width: 640px) {
+  .horizontal-projects__card {
+    width: 420px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .horizontal-projects {
+    height: auto;
+    overflow-x: auto;
+    overflow-y: hidden;
+    scroll-snap-type: x mandatory;
+    -webkit-overflow-scrolling: touch;
+  }
+
+  .horizontal-projects__track {
+    padding-right: 1.5rem;
+  }
+
+  .horizontal-projects__card {
+    scroll-snap-align: start;
+  }
+}

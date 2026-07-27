@@ -1,15 +1,21 @@
 import type { ReactNode } from "react";
 
 const SKILLS = [
-  "UI/UX Design",
-  "Design Systems",
-  "Prototyping & Motion",
-  "Frontend Development",
-  "TypeScript & React",
-  "Interaction Design",
-  "Performance Tuning",
-  "Accessibility",
-  "Visual Identity",
+  "Manual Testing",
+  "Test Case Design & Execution",
+  "Bug Reporting & Tracking",
+  "Functional Testing",
+  "Regression Testing",
+  "Smoke & Sanity Testing",
+  "Web Application Testing",
+  "Mobile Application Testing",
+  "API Testing with Postman",
+  "SDLC & STLC",
+  "UI/UX",
+  "Jira & Trello",
+  "Project Planning & Coordination",
+  "Task & Timeline Management",
+  "Microsoft Excel & Google Sheets",
 ];
 
 export function Skills(): ReactNode {
