@@ -110,7 +110,7 @@ const PROJECTS: Project[] = [
       "A platform for managing products, catalogs, and customer orders through a centralized e-commerce workflow.",
     meta: "QA & Project Management",
     imageRatio: 1024 / 768,
-    image: "/project/study.png",
+    image: "/project/ecom.png",
     imageAlt: "ECOM e-commerce management system",
   },
   {
